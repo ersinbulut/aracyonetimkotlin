@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardElevation="3dp"
+    app:cardCornerRadius="20dp"
+    app:cardBackgroundColor="@color/card_background">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/ic_launcher_background">
+
+        <!-- Warning Icon (top right) -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/imgWarning"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:src="@android:drawable/stat_notify_error"
+                android:tint="@color/warning_yellow"
+                android:visibility="gone"/>
+
+        </RelativeLayout>
+
+        <!-- Car Image -->
+        <ImageView
+            android:id="@+id/imgCar"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerInside"
+            android:layout_gravity="center"
+            android:src="@drawable/car"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Plate Number -->
+        <TextView
+            android:id="@+id/txtPlate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/plate_blue"
+            android:layout_marginTop="16dp"
+            android:text="34MGL03"/>
+
+        <!-- Brand Name -->
+        <TextView
+            android:id="@+id/txtBrand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="4dp"
+            android:text="RENAULT EXPRESS"/>
+
+        <!-- KM Info -->
+        <TextView
+            android:id="@+id/txtKm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="8dp"
+            android:text="61.000 km"/>
+
+        <!-- Details Button -->
+        <Button
+            android:id="@+id/btnDetails"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Detaylar"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:background="@color/primary_blue"
+            android:layout_marginTop="16dp"
+            android:textAllCaps="false"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

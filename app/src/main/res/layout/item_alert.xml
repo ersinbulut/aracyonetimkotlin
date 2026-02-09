@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardElevation="3dp"
+    app:cardCornerRadius="12dp"
+    app:cardBackgroundColor="@color/card_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <!-- Warning Icon -->
+        <ImageView
+            android:id="@+id/imgAlertIcon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/stat_notify_error"
+            android:tint="@color/warning_yellow"
+            android:layout_gravity="center_vertical"/>
+
+        <!-- Alert Content -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp"
+            android:layout_gravity="center_vertical">
+
+            <!-- Car Plate -->
+            <TextView
+                android:id="@+id/txtAlertPlate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="34MGL03"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"/>
+
+            <!-- Alert Message -->
+            <TextView
+                android:id="@+id/txtAlertMessage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kasko tarihi yaklaşıyor"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="4dp"/>
+
+            <!-- Date Info -->
+            <TextView
+                android:id="@+id/txtAlertDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="15.03.2026"
+                android:textSize="12sp"
+                android:textColor="@color/warning_yellow"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp"/>
+
+        </LinearLayout>
+
+        <!-- Days Left Badge -->
+        <TextView
+            android:id="@+id/txtDaysLeft"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5 gün"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@color/warning_yellow"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:layout_gravity="center_vertical"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
